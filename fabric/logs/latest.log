@@ -1,0 +1,15 @@
+[18:37:35] [Test worker/WARN]: /tmp/junit-12228690390746434946/demo.json is not UTF-8 text: defaults are used, and the file is left as it is. Fix it or delete it, then restart.
+[18:37:35] [Test worker/WARN]: /tmp/junit-16253901254504680882/demo.json is not a JSON object (com.google.gson.stream.MalformedJsonException: Expected name at line 1 column 20 path $.show_hud
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json): defaults are used, and the file is left as it is. Fix it or delete it, then restart.
+[18:37:35] [Test worker/WARN]: /tmp/junit-3507618660100593089/demo.json is not a JSON object (com.google.gson.stream.MalformedJsonException: Expected name at line 1 column 20 path $.show_hud
+See https://github.com/google/gson/blob/main/Troubleshooting.md#malformed-json): defaults are used, and the file is left as it is. Fix it or delete it, then restart.
+[18:37:35] [Test worker/WARN]: /tmp/junit-9046474505036995722/serverconfig/demo.json could not be written (java.nio.file.AccessDeniedException: /tmp/junit-9046474505036995722/serverconfig/demo.json.b3daea05-5542-4548-982e-863894fa5fb2.tmp): the values in use stay, and the file is left as it is.
+[18:37:35] [Test worker/WARN]: /tmp/junit-9046474505036995722/serverconfig/other.json could not be written (java.nio.file.AccessDeniedException: /tmp/junit-9046474505036995722/serverconfig/other.json.8e7ca692-fe02-40c6-ac68-cd7ce0e82cb8.tmp): the values in use stay, and the file is left as it is.
+[18:37:35] [Test worker/WARN]: /tmp/junit-5919763469413637239/serverconfig/demo.json: `range`: 8.5 is not a whole number, set to the default 8
+[18:37:35] [Test worker/WARN]: /tmp/junit-6332736763158770579/demo.json: `show_hud`: "yes" is not true or false, set to the default true
+[18:37:35] [Test worker/WARN]: /tmp/junit-6332736763158770579/demo.json: `quality`: "ultra" is not one of fast, fancy, set to the default "fancy"
+[18:37:35] [Test worker/WARN]: /tmp/junit-6332736763158770579/demo.json: `title`: 3 is not a string, set to the default "Hello"
+[18:37:35] [Test worker/WARN]: /tmp/junit-6332736763158770579/demo.json: `tint`: "#12345" is not a colour written #RRGGBB, set to the default "#336699"
+[18:37:35] [Test worker/WARN]: /tmp/junit-18296134247140265877/world/serverconfig/demo.json: `range`: 500 is above the maximum 64, set to 64
+[18:37:35] [Test worker/WARN]: /tmp/junit-18296134247140265877/world/serverconfig/demo.json: `speed`: 0.1 is below the minimum 0.5, set to 0.5
+[18:37:35] [Test worker/WARN]: Server settings of demo received from the server with problems (a value the client cannot read keeps its default): `range`: "far" is not a number; `newer` is not a SERVER setting of demo

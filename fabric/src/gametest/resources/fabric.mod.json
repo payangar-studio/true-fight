@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "truefight_gametest",
+  "version": "0.0.0",
+  "name": "truefight gametests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["com.payangar.truefight.gametest.ExampleServerGameTest"],
+    "fabric-client-gametest": ["com.payangar.truefight.gametest.ExampleClientGameTest"]
+  },
+  "depends": {
+    "fabric-api": "*"
+  }
+}
