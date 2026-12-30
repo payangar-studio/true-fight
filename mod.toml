@@ -22,3 +22,10 @@ type = "required"
 loaders = ["fabric"]
 modrinth = "fabric-api"
 curseforge = "fabric-api"
+
+# FIXME: fake (spike) - PAL plays the attack animations.
+[[dependencies]]
+id = "player_animation_library"
+type = "required"
+loaders = ["fabric"]
+modrinth = "player-animation-library"

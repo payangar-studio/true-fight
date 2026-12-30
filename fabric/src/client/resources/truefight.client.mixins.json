@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.payangar.truefight.fabric.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityTurnMixin",
+    "ItemInHandLayerMixin",
+    "PlayerModelHeadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
